@@ -2,7 +2,7 @@
 
 Code and data accompanying:
 
-> Spisak N., de Manuel M., Przeworski M. **Collateral mutagenesis funnels multiple sources of DNA damage into a ubiquitous mutational signature.** *bioRxiv* (2025). [doi.org/10.1101/2025.08.28.672844](https://doi.org/10.1101/2025.08.28.672844)
+> Spisak N., de Manuel M., Przeworski M. **Collateral mutagenesis funnels varied DNA damage types into signature SBS5** *Nature* (2026). [doi.org/10.1038/s41586-026-11407-5](https://doi.org/10.1038/s41586-026-11407-5)
 
 The repository contains the processed data and Jupyter notebooks needed to reproduce the main-text and supplementary figures of the paper.
 
@@ -44,6 +44,14 @@ sbs5/
 
 Each `fig*.ipynb` regenerates the corresponding figure from the files in `data/`. The other notebooks produce the intermediate objects they rely on (signature attributions, cluster calls, genomic features).
 
+## Note on the confidence intervals in Figure 5
+
+The legend of Fig. 5d,e states that the 95% CIs were obtained by bootstrapping individuals or trios.
+This is incorrect: the resampling unit is the sequenced sample, that is single cells, crypts, and trios for maternal
+and paternal germline mutations.
+
+The same applies to Extended Data Fig. 7b,c.
+
 ## Data sources
 
 Raw sequencing data are not redistributed here. Accessions for all public datasets are listed in Table S3 of the paper.
@@ -51,3 +59,4 @@ Raw sequencing data are not redistributed here. Accessions for all public datase
 ## Contact
 
 natanael.spisak@gmail.com, marcdemanuelmontero@gmail.com
+
