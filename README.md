@@ -47,10 +47,10 @@ Each `fig*.ipynb` regenerates the corresponding figure from the files in `data/`
 ## Note on the confidence intervals in Figure 5
 
 The legend of Fig. 5d,e states that the 95% CIs were obtained by bootstrapping individuals or trios.
-This is incorrect: the resampling unit is the sequenced sample, that is single cells, crypts, and trios for maternal
-and paternal germline mutations.
+This is due to an error: the resampling unit is the sequenced sample, that is single cells, crypts, and trios for maternal
+and paternal germline mutations. 
 
-The same applies to Extended Data Fig. 7b,c.
+The same applies to Extended Data Fig. 7b,c. We apologize for the confusion.
 
 ## Data sources
 
